@@ -1,0 +1,106 @@
+.Badge--sideThread,
+.Badge--sideThreaded {
+  background-color: #5b6b7f;
+}
+
+// Under the title in the discussion hero, which takes the tag's colour: inherit
+// the hero's own text colour so it stays readable on any tag colour.
+.SideThreadHero {
+  margin-top: 6px;
+  font-size: 14px;
+  color: inherit;
+  opacity: 0.85;
+
+  a {
+    color: inherit;
+    font-weight: 600;
+    text-decoration: underline;
+  }
+}
+
+.SideThreadComposerNotice {
+  font-size: 13px;
+  color: var(--muted-color);
+  margin-top: 2px;
+}
+
+.SideThreadOverview {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  font-size: 13px;
+  color: inherit;
+}
+
+.SideThreadOverview-label {
+  opacity: 0.85;
+}
+
+// A grey that reads on light and dark tag colours alike, and on the plain
+// hero in both themes.
+.SideThreadOverview-chip {
+  display: inline-block;
+  max-width: 100%;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(127, 127, 127, 0.22);
+  line-height: 1.5;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: inherit;
+
+  strong {
+    font-weight: 600;
+  }
+}
+
+a.SideThreadOverview-chip,
+a.SideThreadOverview-chip:hover,
+a.SideThreadOverview-chip:focus {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.SideThreadOverview-chip:hover,
+a.SideThreadOverview-chip:focus-visible {
+  background: rgba(127, 127, 127, 0.36);
+}
+
+// Scoped under the modal: core's `.Form-group label` rules would otherwise
+// make the rows block-level and bold.
+.MoveToSideThreadModal .Form-group .MoveToSideThreadModal-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  margin: 0 0 8px;
+  padding: 12px 14px;
+  border-radius: var(--border-radius);
+  // The modal body is control-bg on phones: use the page colour to stand out.
+  background: var(--body-bg);
+  color: var(--text-color);
+  font-weight: normal;
+  line-height: 1.35;
+  cursor: pointer;
+
+  input {
+    flex: none;
+    margin: 0;
+    width: 18px;
+    height: 18px;
+    accent-color: var(--primary-color);
+  }
+}
+
+.MoveToSideThreadModal .Form-group .MoveToSideThreadModal-option--selected {
+  box-shadow: inset 0 0 0 2px var(--primary-color);
+}
+
+.MoveToSideThreadModal .Button--block {
+  width: 100%;
+  justify-content: center;
+}
